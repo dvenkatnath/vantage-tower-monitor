@@ -1,0 +1,7 @@
+node_modules/
+.tanstack/
+.vercel/
+dist/
+.output/
+*.log
+.env*
